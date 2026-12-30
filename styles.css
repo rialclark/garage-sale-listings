@@ -329,3 +329,22 @@ html.modal-open{overflow:hidden}
   .callbar a+a{border-left:1px solid rgba(255,255,255,.25)}
   body{padding-bottom:56px}
 }
+
+/* Kit bonuses and next steps */
+.offer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:22px}
+.offer-card h4,.offer-start h4{font-family:"Baloo 2","Nunito Sans",system-ui,sans-serif;color:var(--navy);font-size:1.2rem;line-height:1.2;margin:0 0 8px}
+.offer-start{margin-top:20px;background:var(--ice)}
+.offer-start ol{padding-left:1.4em;margin-bottom:12px}
+.offer-start li{margin-bottom:6px}
+.offer-start p:last-child{margin-bottom:0}
+.offer-next{margin-top:48px}
+.offer-card.feature h4{margin-top:0}
+.offer-card:hover,.offer-start:hover,.board-card:hover,.promise-card:hover{transform:none}
+.request-pair .form-card{position:static}
+.board-card{margin-top:24px}
+#board-packet-done{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
+#board-packet-done p:last-child{margin-bottom:0}
+.promise-card h2{font-size:clamp(1.5rem,2.6vw,2rem)}
+.promise-card p:last-child{margin-bottom:0}
+section#promise{padding-top:40px;padding-bottom:40px}
+@media (max-width:720px){.offer-grid{grid-template-columns:1fr}}
